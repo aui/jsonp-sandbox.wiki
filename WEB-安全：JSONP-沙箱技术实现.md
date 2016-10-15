@@ -1,5 +1,3 @@
-# WEB 安全：JSONP 沙箱技术实现
-
 2005 年 12 月，Bob Ippolito 正式提出 JSONP，以实现跨域请求 JSON 数据。目前 JSONP 已经是业界使用广泛的跨域数据获取方案。
 
 ## JSONP 原理
